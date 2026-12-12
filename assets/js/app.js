@@ -179,3 +179,41 @@
     intro();cursor();header();reveal();heroParallax();magnetic();tilt();hgal();counters();menu();forms();nav();
   });
 })();
+
+/* ==== галерея изделия (лайтбокс) ==== */
+(function(){
+  var GALS={
+    letters:{t:"Вывески",s:"Фото объектов",imgs:["letters","letters-tall","box","mount"]},
+    bukvy:{t:"Объёмные буквы",s:"Фото объектов",imgs:["letters","letters-tall","mount","letters"]},
+    koroba:{t:"Световые короба",s:"Фото объектов",imgs:["box","box-tall","windows"]},
+    roof:{t:"Надкрышные конструкции",s:"Фото объектов",imgs:["roof","roof-tall","facade"]},
+    neon:{t:"Неон",s:"Фото объектов",imgs:["neon","neon-tall","led"]},
+    led:{t:"LED-экраны",s:"Фото объектов",imgs:["led","led-tall","facade"]},
+    facade:{t:"Подсветка фасада",s:"Фото объектов",imgs:["facade","facade-tall","roof"]},
+    stele:{t:"Стеллы",s:"Фото объектов",imgs:["stele","stele-tall","windows"]},
+    stand:{t:"Стенды",s:"Фото объектов",imgs:["stand","stand-tall","office"]},
+    windows:{t:"Брендирование витрин",s:"Фото объектов",imgs:["windows","windows-tall","box"]},
+    office:{t:"Оформление офисов",s:"Фото объектов",imgs:["office","office-tall","stand"]},
+    interior:{t:"Интерьерные вывески",s:"Фото объектов",imgs:["office","neon","mount"]}
+  };
+  var lb=document.getElementById('lb'); if(!lb) return;
+  var lbT=document.getElementById('lbT'),lbS=document.getElementById('lbS'),lbG=document.getElementById('lbG');
+  function close(){lb.classList.remove('on');lb.setAttribute('aria-hidden','true');document.body.classList.remove('lock');}
+  function open(key){
+    var g=GALS[key]; if(!g) return;
+    lbT.textContent=g.t; lbS.textContent=g.s; lbG.innerHTML='';
+    g.imgs.forEach(function(n){
+      var f=document.createElement('figure');
+      var i=document.createElement('img');
+      i.src='assets/img/'+n+'.jpg'; i.alt=g.t; i.loading='lazy';
+      f.appendChild(i); lbG.appendChild(f);
+    });
+    lb.classList.add('on'); lb.setAttribute('aria-hidden','false'); document.body.classList.add('lock');
+  }
+  document.addEventListener('click',function(e){
+    var w=e.target.closest('[data-gal]');
+    if(w){e.preventDefault();open(w.getAttribute('data-gal'));return;}
+    if(e.target.closest('.lb__x')||e.target===lb) close();
+  });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+})();
