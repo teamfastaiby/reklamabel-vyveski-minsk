@@ -285,3 +285,8 @@ body.hot .cur2{width:64px;height:64px;margin:-32px 0 0 -32px;border-color:var(--
 .ft__prod a:hover{color:var(--lime)}
 .curtain span{display:block;text-align:center}
 .curtain span img{margin:0 auto 18px}
+
+/* логотип с белыми буквами — крупнее и читаемее */
+.lg img{width:52px;height:52px;border-radius:50%;box-shadow:0 0 0 1px rgba(245,245,243,.18),0 0 24px rgba(124,92,255,.28)}
+.curtain span img{height:clamp(86px,13vw,132px);width:auto;border-radius:50%}
+.ft__lg img{width:88px;height:88px;border-radius:50%;box-shadow:0 0 0 1px rgba(245,245,243,.14),0 0 28px rgba(124,92,255,.22)}
