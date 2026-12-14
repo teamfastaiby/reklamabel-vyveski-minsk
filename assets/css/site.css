@@ -316,3 +316,30 @@ body.hot .cur2{width:64px;height:64px;margin:-32px 0 0 -32px;border-color:var(--
 .cc__ms a[href*="t.me"]{color:#1E96D6}
 .cc__ms a[href^="viber"]{color:#6C3FE0}
 .cc__ms a[href*="instagram"]{color:#C1247B}
+
+/* значки соцсетей: фирменные глифы в цветных кружках, крупнее */
+.mi{width:34px;height:34px;display:inline-grid;place-items:center;border-radius:50%;color:#fff;flex:0 0 auto;transition:transform .22s,box-shadow .22s;box-shadow:0 4px 12px -6px rgba(0,0,0,.7)}
+.mi svg{width:17px;height:17px;fill:currentColor;stroke:none}
+.mi:hover{transform:translateY(-2px) scale(1.06)}
+.mi--tel{background:linear-gradient(145deg,#8B6BFF,#5B3BE0)}
+.mi--tg{background:linear-gradient(145deg,#4FC3F7,#1E96D6)}
+.mi--vb{background:linear-gradient(145deg,#9E7BFF,#6650E0)}
+.mi--ig{background:linear-gradient(45deg,#F9CE34 0%,#EE2A7B 52%,#6228D7 100%)}
+.mi--ig svg{width:18px;height:18px}
+.mi--tg svg{width:18px;height:16px}
+.cc__ms .mi{width:40px;height:40px}
+.cc__ms .mi svg{width:20px;height:20px}
+.mnav .mi{width:44px;height:44px}
+.mnav .mi svg{width:21px;height:21px}
+@media(max-width:1060px){.mi{width:32px;height:32px}}
+
+/* строки связи в карточках контактов */
+.cc__ms{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.cc__ms a{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--ink);background:#EDEBE6;border-radius:100px;padding:5px 14px 5px 5px;transition:.2s}
+.cc__ms a:hover{background:#E2DFD8;transform:translateY(-1px)}
+.cc__ms a .mi{width:30px;height:30px;box-shadow:none}
+.cc__ms a .mi svg{width:15px;height:15px}
+.mi--tg svg{width:auto;height:16px}
+.mi--vb svg{width:17px;height:17px}
+.cc__ms a .mi--tg svg{height:14px}
+.cc__ms a .mi--ig svg{width:15px;height:15px}
