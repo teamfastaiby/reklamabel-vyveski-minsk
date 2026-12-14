@@ -149,10 +149,10 @@
 
   /* формы → WhatsApp */
   function forms(){
-    $$("form[data-wa]").forEach(function(f){
+    $$("form[data-tg]").forEach(function(f){
       f.addEventListener("submit",function(e){
         e.preventDefault();
-        var num=f.getAttribute("data-wa");
+        var link=f.getAttribute("data-tg");
         var val=function(n){var el=f.querySelector("[name="+n+"]");return el?String(el.value||"").trim():""};
         var lines=["Заявка с сайта — РекламаБел"];
         if(val("name")) lines.push("Имя: "+val("name"));
@@ -161,8 +161,15 @@
         if(val("size")) lines.push("Размеры/объём: "+val("size"));
         if(val("city")) lines.push("Город: "+val("city"));
         if(val("msg")) lines.push("Комментарий: "+val("msg"));
-        window.open("https://wa.me/"+num+"?text="+encodeURIComponent(lines.join("\n")),"_blank","noopener");
-        var ok=$(".form__ok",f); if(ok) ok.classList.add("on");
+        var txt=lines.join("\n");
+        var go=function(){
+          var ok=$(".form__ok",f);
+          if(ok){ ok.textContent="Текст заявки скопирован — вставьте его в чат Telegram"; ok.classList.add("on"); }
+          window.open(link,"_blank","noopener");
+        };
+        if(navigator.clipboard&&navigator.clipboard.writeText){
+          navigator.clipboard.writeText(txt).then(go,go);
+        } else { go(); }
       });
     });
   }

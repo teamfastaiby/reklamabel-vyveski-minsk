@@ -290,3 +290,29 @@ body.hot .cur2{width:64px;height:64px;margin:-32px 0 0 -32px;border-color:var(--
 .lg img{width:52px;height:52px;border-radius:50%;box-shadow:0 0 0 1px rgba(245,245,243,.18),0 0 24px rgba(124,92,255,.28)}
 .curtain span img{height:clamp(86px,13vw,132px);width:auto;border-radius:50%}
 .ft__lg img{width:88px;height:88px;border-radius:50%;box-shadow:0 0 0 1px rgba(245,245,243,.14),0 0 28px rgba(124,92,255,.22)}
+
+/* ==== лого: белые буквы на тёмном, чёрные на светлом; без растяжки ==== */
+.lgimg{display:block;object-fit:contain;object-position:center;aspect-ratio:1/1;border-radius:50%;background:transparent}
+.lg .lgimg{width:52px;height:52px;flex:0 0 52px;box-shadow:0 0 0 1px rgba(245,245,243,.16),0 0 22px rgba(124,92,255,.25)}
+.curtain .lgimg{width:auto;height:clamp(92px,13vw,132px);margin:0 auto 16px;box-shadow:0 0 40px rgba(124,92,255,.35)}
+.ft__lg .lgimg{width:92px;height:92px;flex:0 0 92px;box-shadow:0 0 0 1px rgba(245,245,243,.12),0 0 26px rgba(124,92,255,.22)}
+.cc__lg{width:58px;height:58px;object-fit:contain;border-radius:50%;margin-bottom:10px;box-shadow:0 6px 18px -10px rgba(20,20,30,.45)}
+@media(max-width:640px){.lg .lgimg{width:44px;height:44px;flex:0 0 44px}}
+
+/* ==== иконки-кружки как на фото: телефон, Telegram, Viber, Instagram ==== */
+.mi{width:30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff;transition:transform .2s,box-shadow .2s,filter .2s;border:0}
+.mi svg{width:15px;height:15px;display:block}
+.mi:hover{transform:translateY(-2px) scale(1.06);filter:brightness(1.08)}
+.mi--tel{background:linear-gradient(145deg,#8B6BFF,#5B3BE0);box-shadow:0 6px 16px -8px rgba(124,92,255,.9)}
+.mi--tg{background:linear-gradient(145deg,#4FC3F7,#1E96D6);box-shadow:0 6px 16px -8px rgba(41,169,235,.9)}
+.mi--vb{background:linear-gradient(145deg,#9B7BFF,#6C3FE0);box-shadow:0 6px 16px -8px rgba(115,96,242,.9)}
+.mi--ig{background:linear-gradient(45deg,#F9CE34,#EE2A7B 45%,#6228D7);box-shadow:0 6px 16px -8px rgba(238,42,123,.9)}
+.ph__r{gap:7px}
+.mnav .mi{width:44px;height:44px}
+.mnav .mi svg{width:20px;height:20px}
+.cc__ms a svg{width:16px;height:16px}
+.cc__ms a{display:inline-flex;align-items:center;gap:7px}
+.cc__ms a[href^="tel:"]{color:#5B3BE0}
+.cc__ms a[href*="t.me"]{color:#1E96D6}
+.cc__ms a[href^="viber"]{color:#6C3FE0}
+.cc__ms a[href*="instagram"]{color:#C1247B}
