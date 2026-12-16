@@ -190,11 +190,11 @@
 /* ==== галерея изделия (лайтбокс) ==== */
 (function(){
   var GALS={
-    letters:{t:"Вывески",s:"Наши объекты",imgs:["letters","lettersg2","lettersg3","lettersg4","lettersg5","lettersg6","lettersg7","lettersg8","lettersg9","lettersg10","lettersg11","lettersg12","lettersg13","letters-tall"]},
+    letters:{t:"Вывески",s:"Наши объекты",imgs:["letters","lettersg2","lettersg3","lettersg4","lettersg5","lettersg6","lettersg7","lettersg8","lettersg9","lettersg10","lettersg11","letters-tall"]},
     bukvy:{t:"Объёмные буквы",s:"Наши объекты",imgs:["mount","mountg2","mountg3","mountg4","mountg5","mountg6","mountg7","mountg8","mount-tall"]},
     koroba:{t:"Световые короба",s:"Наши объекты",imgs:["box","boxg2","boxg3","boxg4","boxg5","boxg6","box-tall"]},
     roof:{t:"Надкрышные конструкции",s:"Наши объекты",imgs:["roof","roofg2","roofg3","roofg4","roof-tall"]},
-    neon:{t:"Неон",s:"Наши объекты",imgs:["neon","neong2","neong3","neong4","neong5","neon-tall"]},
+    neon:{t:"Неон",s:"Наши объекты",imgs:["neon","neong2","neong3","neong4","neong5","neong6","neon-tall"]},
     led:{t:"LED-экраны",s:"Наши объекты",imgs:["led","ledg2","ledg3","ledg4","led-tall"]},
     facade:{t:"Подсветка фасада",s:"Наши объекты",imgs:["facade","facadeg2","facadeg3","facadeg4","facade-tall"]},
     stele:{t:"Стеллы",s:"Наши объекты",imgs:["stele","steleg2","steleg3","stele-tall"]},
@@ -212,7 +212,7 @@
     g.imgs.forEach(function(n){
       var f=document.createElement('figure');
       var i=document.createElement('img');
-      i.src='assets/img/'+n+'.jpg'; i.alt=g.t; i.loading='lazy';
+      i.src='assets/img/'+n+'.jpg'; i.alt=g.t; i.loading='eager';
       f.appendChild(i); lbG.appendChild(f);
     });
     lb.classList.add('on'); lb.setAttribute('aria-hidden','false'); document.body.classList.add('lock');
