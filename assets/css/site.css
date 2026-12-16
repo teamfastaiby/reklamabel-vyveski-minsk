@@ -343,3 +343,22 @@ body.hot .cur2{width:64px;height:64px;margin:-32px 0 0 -32px;border-color:var(--
 .mi--vb svg{width:17px;height:17px}
 .cc__ms a .mi--tg svg{height:14px}
 .cc__ms a .mi--ig svg{width:15px;height:15px}
+
+/* ==== 16.12.2026: логотип — название в шапке, лого только на загрузке ==== */
+/* шапка: словесный знак без круглой плашки */
+.hd .lg{gap:0}
+.hd .lg__tx{gap:5px}
+.hd .lg__tx>span{font-family:var(--ff-d);font-weight:600;font-size:25px;line-height:.95;text-transform:uppercase;letter-spacing:-.015em;color:var(--white)}
+.hd .lg__tx>span b{color:var(--violet);font-weight:600}
+.hd .lg__tx small{font-size:8px;letter-spacing:.2em;color:#8A8A96}
+.hd.on .lg__tx>span{font-size:23px}
+@media(max-width:640px){
+  .hd .lg__tx>span{font-size:21px}
+  .hd .lg__tx small{font-size:7.5px;letter-spacing:.16em}
+}
+/* загрузка: только логотип, крупно и по центру */
+.curtain{place-items:center}
+.curtain>img.lgimg{height:clamp(150px,22vw,240px);width:auto;border-radius:50%;
+  box-shadow:0 0 0 1px rgba(245,245,243,.10),0 0 90px rgba(124,92,255,.32);
+  opacity:0;animation:cin .9s var(--ease) .12s forwards}
+@media(max-width:640px){.curtain>img.lgimg{height:clamp(120px,34vw,180px)}}
