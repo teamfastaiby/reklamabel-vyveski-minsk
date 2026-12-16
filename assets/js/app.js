@@ -190,18 +190,18 @@
 /* ==== галерея изделия (лайтбокс) ==== */
 (function(){
   var GALS={
-    letters:{t:"Вывески",s:"Фото объектов",imgs:["letters","letters-tall","box","mount"]},
-    bukvy:{t:"Объёмные буквы",s:"Фото объектов",imgs:["letters","letters-tall","mount","letters"]},
-    koroba:{t:"Световые короба",s:"Фото объектов",imgs:["box","box-tall","windows"]},
-    roof:{t:"Надкрышные конструкции",s:"Фото объектов",imgs:["roof","roof-tall","facade"]},
-    neon:{t:"Неон",s:"Фото объектов",imgs:["neon","neon-tall","led"]},
-    led:{t:"LED-экраны",s:"Фото объектов",imgs:["led","led-tall","facade"]},
-    facade:{t:"Подсветка фасада",s:"Фото объектов",imgs:["facade","facade-tall","roof"]},
-    stele:{t:"Стеллы",s:"Фото объектов",imgs:["stele","stele-tall","windows"]},
-    stand:{t:"Стенды",s:"Фото объектов",imgs:["stand","stand-tall","office"]},
-    windows:{t:"Брендирование витрин",s:"Фото объектов",imgs:["windows","windows-tall","box"]},
-    office:{t:"Оформление офисов",s:"Фото объектов",imgs:["office","office-tall","stand"]},
-    interior:{t:"Интерьерные вывески",s:"Фото объектов",imgs:["office","neon","mount"]}
+    letters:{t:"Вывески",s:"Наши объекты",imgs:["letters","lettersb","lettersc","letters-tall"]},
+    bukvy:{t:"Объёмные буквы",s:"Наши объекты",imgs:["mount","mountb","mountc","mount-tall"]},
+    koroba:{t:"Световые короба",s:"Наши объекты",imgs:["box","boxb","boxc","box-tall"]},
+    roof:{t:"Надкрышные конструкции",s:"Наши объекты",imgs:["roof","roofb","roofc","roof-tall"]},
+    neon:{t:"Неон",s:"Наши объекты",imgs:["neon","neonb","neonc","neon-tall"]},
+    led:{t:"LED-экраны",s:"Наши объекты",imgs:["led","ledb","ledc","led-tall"]},
+    facade:{t:"Подсветка фасада",s:"Наши объекты",imgs:["facade","facadeb","facadec","facade-tall"]},
+    stele:{t:"Стеллы",s:"Наши объекты",imgs:["stele","steleb","stelec","stele-tall"]},
+    stand:{t:"Стенды",s:"Наши объекты",imgs:["stand","standb","standc","stand-tall"]},
+    windows:{t:"Брендирование витрин",s:"Наши объекты",imgs:["windows","windowsb","windowsc","windows-tall"]},
+    office:{t:"Оформление офисов",s:"Наши объекты",imgs:["office","officeb","officec","office-tall"]},
+    interior:{t:"Интерьерные вывески",s:"Наши объекты",imgs:["interior","interiorb","interiorc","interior-tall"]}
   };
   var lb=document.getElementById('lb'); if(!lb) return;
   var lbT=document.getElementById('lbT'),lbS=document.getElementById('lbS'),lbG=document.getElementById('lbG');
